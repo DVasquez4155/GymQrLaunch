@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-27T22:48:08",
+  "description": "## [0.2.0](https://github.com/DVasquez4155/GymQrLaunch/compare/v0.1.2...v0.2.0) (2026-12-27)\n\n### ✨ New Features\n\n* add City Sports gym QR launcher patch ([cc72336](https://github.com/DVasquez4155/GymQrLaunch/commit/cc72336c83445c748203bbaa6c9529b7b28f448a))",
+  "download_url": "https://github.com/DVasquez4155/GymQrLaunch/releases/download/v0.2.0/patches-0.2.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "0.2.0"
 }

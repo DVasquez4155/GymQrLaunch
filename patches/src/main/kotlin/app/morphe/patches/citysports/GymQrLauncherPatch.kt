@@ -1,5 +1,6 @@
 package app.morphe.patches.citysports
 
+import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.resourcePatch
 import org.w3c.dom.Element
 
@@ -8,7 +9,7 @@ val gymQrLauncherPatch = resourcePatch(
     name = "City Sports gym QR launcher",
     description = "Adds a 'Gym QR' launcher icon that opens the check-in screen directly.",
 ) {
-    compatibleWith("com.citysportsfitness.android")
+    compatibleWith(Compatibility("com.citysportsfitness.android", "City Sports"))
 
     execute {
         document("AndroidManifest.xml").use { document ->
